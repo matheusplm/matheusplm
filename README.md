@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="https://img.shields.io/badge/Apotheosys_IDE-novo-2EE6D6?style=for-the-badge&labelColor=1C1830" alt="Apotheosys IDE"/></a>
 <a href="https://www.linkedin.com/in/matheus-pereira-lopes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.apotheosys.com.br/"><img src="https://img.shields.io/badge/ApotheoSys-1C1830?style=for-the-badge&logoColor=white" alt="ApotheoSys"/></a>
 <a href="https://www.potinhodigital.com.br/"><img src="https://img.shields.io/badge/Potinho_Digital-B8392C?style=for-the-badge" alt="Potinho Digital"/></a>
@@ -11,6 +12,17 @@
 <a href="mailto:matheusplmorais@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-ide-dark.svg">
+  <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
+</picture>
+
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, troca automática por cota, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+
+<p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a></p>
 
 <br/>
 
