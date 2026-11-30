@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="https://img.shields.io/badge/Apotheosys_IDE-novo-2EE6D6?style=for-the-badge&labelColor=1C1830" alt="Apotheosys IDE"/></a>
+<a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><img src="https://img.shields.io/github/v/release/matheusplm/apotheosys-ide?style=for-the-badge&label=Apotheosys%20IDE&color=2EE6D6&labelColor=1C1830" alt="Apotheosys IDE, última versão"/></a>
 <a href="https://www.linkedin.com/in/matheus-pereira-lopes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.apotheosys.com.br/"><img src="https://img.shields.io/badge/ApotheoSys-1C1830?style=for-the-badge&logoColor=white" alt="ApotheoSys"/></a>
 <a href="https://www.potinhodigital.com.br/"><img src="https://img.shields.io/badge/Potinho_Digital-B8392C?style=for-the-badge" alt="Potinho Digital"/></a>
@@ -20,7 +20,7 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, troca automática por cota, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.8.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a></p>
 
@@ -60,11 +60,11 @@
   <img src="assets/h-potinho-light.svg" width="100%" alt="Potinho Digital">
 </picture>
 
-<a href="https://www.potinhodigital.com.br/"><img src="assets/potinho.svg" width="100%" alt="Potinho Digital: escreva bilhetes, entregue um por dia. Um produto ApotheoSys"></a>
+<a href="https://www.potinhodigital.com.br/"><img src="assets/potinho.svg" width="100%" alt="Potinho Digital: escreva bilhetes, entregue um por dia. No ar na web e no Android. Um produto ApotheoSys"></a>
 
 <img src="assets/potinho-arch.svg" width="100%" alt="Arquitetura do Potinho: React na Vercel, AWS Lambda, DynamoDB multi-tenant, OAuth, notificações por eventos e CI/CD com GitHub Actions">
 
-<p align="center"><a href="https://www.potinhodigital.com.br/"><b>Abrir o Potinho Digital ↗</b></a> · <a href="https://github.com/matheusplm/potinho-digital-front">código do front-end</a></p>
+<p align="center"><a href="https://www.potinhodigital.com.br/"><b>Abrir o Potinho Digital ↗</b></a> · <a href="https://play.google.com/store/apps/details?id=br.com.potinhodigital.app"><b>App na Play Store ↗</b></a> · <a href="https://www.linkedin.com/showcase/potinho-digital/">página no LinkedIn</a></p>
 
 <br/>
 
