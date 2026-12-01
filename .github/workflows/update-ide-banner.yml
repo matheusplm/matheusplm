@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Atualizar banner e README para a última release
+      - name: Atualizar banner, README e changelog para a última release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -24,13 +24,52 @@ jobs:
             echo "Tag inesperada: $tag"
             exit 1
           fi
+          export VER="$ver"
+          export BODY="$(gh api repos/matheusplm/apotheosys-ide/releases/latest --jq .body)"
           sed -i -E "s/(VERSÃO ATUAL · v)[0-9]+\.[0-9]+\.[0-9]+/\1$ver/" assets/ide.svg
           sed -i -E "s/(Apotheosys IDE v)[0-9]+\.[0-9]+\.[0-9]+:/\1$ver:/" README.md
+          python3 - <<'PY'
+          import os, re
+
+          ver = os.environ["VER"]
+          body = os.environ["BODY"].replace("\r\n", "\n")
+          m = re.search(r"### Novidades\s*\n(.*?)(?=\n### |\Z)", body, re.S)
+          notes = m.group(1).strip() if m else ""
+          limit = 3500
+          if len(notes) > limit:
+              cut = notes[:limit]
+              cut = cut[: cut.rfind("\n")]
+              notes = cut.rstrip() + "\n\n_…continua nas notas completas da release._"
+          repo = "https://github.com/matheusplm/apotheosys-ide"
+          parts = [
+              "<!-- IDE-CHANGELOG:START -->",
+              "<details>",
+              f"<summary><b>O que mudou na v{ver}</b></summary>",
+              "",
+          ]
+          if notes:
+              parts += [notes, ""]
+          parts += [
+              f'<p><a href="{repo}/releases/tag/v{ver}">Notas completas da v{ver} ↗</a> · <a href="{repo}/releases">todas as versões ↗</a></p>',
+              "",
+              "</details>",
+              "<!-- IDE-CHANGELOG:END -->",
+          ]
+          block = "\n".join(parts)
+          text = open("README.md", encoding="utf-8").read()
+          new = re.sub(
+              r"<!-- IDE-CHANGELOG:START -->.*?<!-- IDE-CHANGELOG:END -->",
+              lambda _: block,
+              text,
+              flags=re.S,
+          )
+          open("README.md", "w", encoding="utf-8").write(new)
+          PY
           if git diff --quiet; then
             echo "Já está na v$ver, nada a fazer."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "IDE: banner atualizado para v$ver"
+          git commit -am "IDE: banner e changelog atualizados para v$ver"
           git push
