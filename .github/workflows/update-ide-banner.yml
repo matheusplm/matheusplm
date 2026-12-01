@@ -2,7 +2,7 @@ name: Atualizar versão da Apotheosys IDE no perfil
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
