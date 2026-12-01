@@ -20,25 +20,24 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.11.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.12.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.11.0</b></summary>
+<summary><b>O que mudou na v2.12.3</b></summary>
 
-**Atualizar direto da IDE**
-- O aviso de versão nova tem o botão "Atualizar agora": na IDE (Windows), baixa o instalador com barra de progresso, fecha a IDE, instala e abre de novo sozinha; na extensão do VS Code, baixa e instala o .vsix e oferece recarregar a janela. Também pelo comando "Apotheosys: Procurar versão nova".
+**Agentes com começo, meio e fim**
+- Quando um agente em segundo plano termina, o Claude continua sozinho (integra, verifica e responde). No modo unificado essa continuação era descartada em silêncio, e no Claude direto virava texto solto. Agora ela aparece como uma resposta de verdade: o chat mostra que está trabalhando, fecha a resposta no fim e guarda tudo no histórico e no Livro.
+- O que você mandar enquanto ela roda espera a vez, em vez de se misturar e ser encerrado antes da hora. O Parar também vale para ela.
+- A IA principal fala menos: não mostra mais o plano nem descreve o que cada agente vai fazer (no máximo uma linha), manda o texto de verdade só no fim, com o trabalho pronto e conferido, e não termina prometendo "quando terminarem, eu verifico".
+- Agentes rodam em primeiro plano por padrão: a IA espera por eles, integra e só então responde. Segundo plano fica para quando você pedir para seguir conversando.
 
-**Acompanhamento de uso confiável**
-- A IDE não diz mais "sem cota" com a conta cheia de uso. Quando o Claude avisava que bateu um limite, a trava ia até o reset mais distante (até 3 dias); agora vai só até a volta da janela que estourou, e o limite só de um modelo (ex.: semana do Opus) não trava mais o Claude inteiro.
-- Toda trava confere com a leitura real de uso: se a leitura nova mostra cota sobrando (por exemplo, depois de você renovar a cota), a trava cai na hora, inclusive a pausa interna do modo unificado e as contas marcadas como sem cota.
-- O uso das contas não se mistura mais: a IDE parou de trocar o login do Gemini só para ler o uso de outra conta. Cada conta Google mostra o último uso lido enquanto ela estava em uso, com o horário.
-- A leitura de uso acelera com o trabalho: a cada 10 s com a IA trabalhando sem parar (ajustável em `apotheosys.usage.fastestSeconds`), 20 s trabalhando, e vai desacelerando (1, 5, 15 min) até parar depois de 30 min parado. Qualquer atividade acelera de novo.
-- Botão "atualizar uso" na Central para ler todas as contas na hora.
+**Correção**
+- O chat voltava a parar de descer sozinho durante a resposta. Quando o desenho do fluxo de agentes se redesenhava, a página encolhia e crescia de volta num instante, e o chat achava que você tinha rolado para cima. Agora ele só para de acompanhar quando você rola de verdade (roda do mouse, toque, teclado ou barra de rolagem).
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.11.0">Notas completas da v2.11.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.12.3">Notas completas da v2.12.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
