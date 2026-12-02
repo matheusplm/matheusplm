@@ -20,24 +20,20 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.12.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.12.7: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.12.3</b></summary>
+<summary><b>O que mudou na v2.12.7</b></summary>
 
-**Agentes com começo, meio e fim**
-- Quando um agente em segundo plano termina, o Claude continua sozinho (integra, verifica e responde). No modo unificado essa continuação era descartada em silêncio, e no Claude direto virava texto solto. Agora ela aparece como uma resposta de verdade: o chat mostra que está trabalhando, fecha a resposta no fim e guarda tudo no histórico e no Livro.
-- O que você mandar enquanto ela roda espera a vez, em vez de se misturar e ser encerrado antes da hora. O Parar também vale para ela.
-- A IA principal fala menos: não mostra mais o plano nem descreve o que cada agente vai fazer (no máximo uma linha), manda o texto de verdade só no fim, com o trabalho pronto e conferido, e não termina prometendo "quando terminarem, eu verifico".
-- Agentes rodam em primeiro plano por padrão: a IA espera por eles, integra e só então responde. Segundo plano fica para quando você pedir para seguir conversando.
+**Cota acabou com agentes do Gemini rodando: para tudo em vez de travar**
+- Quando a cota acaba, o Antigravity avisa só o orquestrador, e o registro do subagente continua dizendo que ele está vivo. O Apotheosys não lia esse aviso: achava que os agentes ainda rodavam, mostrava "rodando há 11 min" e segurava o chat esperando por eles para sempre.
+- Agora o aviso é lido e o subagente aparece como falho. Se a falha for de cota, o Apotheosys para tudo na hora: marca a IA como sem cota, solta a espera sem chamar o orquestrador de novo (ele também está sem cota), cancela o turno e libera o chat. A mensagem diz quando a cota volta, e a próxima mensagem já vai para outra IA.
+- Subagente que cai por outro erro também deixa de parecer rodando, e a resposta é fechada com o que os outros entregaram.
 
-**Correção**
-- O chat voltava a parar de descer sozinho durante a resposta. Quando o desenho do fluxo de agentes se redesenhava, a página encolhia e crescia de volta num instante, e o chat achava que você tinha rolado para cima. Agora ele só para de acompanhar quando você rola de verdade (roda do mouse, toque, teclado ou barra de rolagem).
-
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.12.3">Notas completas da v2.12.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.12.7">Notas completas da v2.12.7 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
