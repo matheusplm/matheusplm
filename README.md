@@ -20,20 +20,21 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.12.7: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.13.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.12.7</b></summary>
+<summary><b>O que mudou na v2.13.0</b></summary>
 
-**Cota acabou com agentes do Gemini rodando: para tudo em vez de travar**
-- Quando a cota acaba, o Antigravity avisa só o orquestrador, e o registro do subagente continua dizendo que ele está vivo. O Apotheosys não lia esse aviso: achava que os agentes ainda rodavam, mostrava "rodando há 11 min" e segurava o chat esperando por eles para sempre.
-- Agora o aviso é lido e o subagente aparece como falho. Se a falha for de cota, o Apotheosys para tudo na hora: marca a IA como sem cota, solta a espera sem chamar o orquestrador de novo (ele também está sem cota), cancela o turno e libera o chat. A mensagem diz quando a cota volta, e a próxima mensagem já vai para outra IA.
-- Subagente que cai por outro erro também deixa de parecer rodando, e a resposta é fechada com o que os outros entregaram.
+**Menos custo fixo e menos espera, com base num benchmark contra o Claude Code puro**
+- O prompt do orquestrador ficou cerca de 35% menor (de ~17 mil para ~11 mil caracteres no caso típico). Seções repetidas foram juntadas, e as regras de IDE, navegador, segredos e Livro ficaram curtas. Isso é menos token gasto em toda sessão, até numa pergunta de uma linha.
+- Verificação proporcional: quando o turno muda só 1 arquivo, com até 10 linhas, o Apotheosys não roda mais a suíte nem o build no fim. A IA confere o trecho e os diagnósticos do arquivo. Testes e build ficam para mudanças maiores.
+- Leitura pesada vai para o Gemini com regras objetivas: arquivo de mais de ~800 linhas lido inteiro, 4 ou mais arquivos lidos só para entender algo, log ou saída de teste grande, busca no projeto todo e resumo de diff ou documentação usam `ask_gemini` no modo leve.
+- IA sem cota ou desligada some do prompt: com a cota do Gemini zerada, ele não aparece mais como opção de delegação, revisão ou design, e a IA não perde tempo chamando uma IA que vai responder "sem cota". Vale para Claude, Gemini e GPT, e a próxima sessão ou renovação já sai certa.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.12.7">Notas completas da v2.12.7 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.13.0">Notas completas da v2.13.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
