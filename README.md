@@ -20,30 +20,39 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.14.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.14.1: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.14.0</b></summary>
+<summary><b>O que mudou na v2.14.1</b></summary>
 
-**Cota do GPT visível e agentes GPT com orçamento: bem menos token gasto à toa**
-- A cota do ChatGPT aparece no painel de uso: janela de 5h, semana e plano, lidas direto do Codex. Antes o GPT ficava "sem leitura" e o Apotheosys só descobria que a cota tinha acabado quando dava erro. Agora uma trava falsa de "GPT sem cota" cai sozinha quando a leitura mostra cota sobrando.
-- O "5h %" ao lado do botão de enviar mostra a cota da IA que está respondendo, com o nome dela. Antes era sempre a do Claude, mesmo com o Codex respondendo e o Claude desligado.
-- O uso por modelo mostra o modelo GPT de verdade (ex.: `gpt-6.2-sol`), em vez de juntar tudo como "codex".
-- O contexto do Codex mostra o tamanho real da conversa. Antes ele somava todos os passos do turno, parecia sempre perto do limite e fazia o Apotheosys renovar a sessão quase a cada mensagem, jogando o cache fora.
-- Agentes GPT (`ask_gpt`) agora respeitam o orçamento de passos, contexto e tempo (`apotheosys.agents.budget.*`), como os do Claude. Passou do orçamento, o agente para e entrega um resumo do que já fez e do que faltou. Antes ele podia rodar até 60 minutos sem limite de passos, e uma revisão com vários agentes chegava a dezenas de milhões de tokens.
-- Agente GPT com conversa grande (mais de 60 mil tokens) não é mais continuado: a próxima chamada começa limpa, porque cada passo de uma sessão grande reenviava o histórico inteiro.
-- O pedido aos agentes GPT pede para ficar no escopo da tarefa (buscar o trecho em vez de abrir o arquivo inteiro), e não mais para "investigar o que mais precisar".
-- Com uma única IA ajudante, o orquestrador abre no máximo 2 frentes em vez de 2 a 4, porque todas saem da mesma cota. Agente que voltou com erro ou parou no orçamento não é relançado com a tarefa inteira.
-- O Codex que responde "thread/resume failed: list_turns is not supported yet" não trava mais a conversa: o Apotheosys abre uma sessão nova com o histórico e segue.
-- Botão Instalar funciona sem ser administrador. O Claude Code agora é instalado de verdade, pelo instalador oficial que grava na pasta do usuário; antes o botão só abria o site. O Codex, se o npm não tiver permissão na pasta global (Linux/WSL sem sudo), é instalado em `~/.local`. Se ainda assim falhar, o aviso mostra o comando certo, com um botão para copiar.
-- "Suas IAs" diz com clareza o que falta: "Falta instalar o Claude Code (programa de terminal do Claude)", em vez de "Claude Code não encontrado".
-- Conectado ao WSL (ou SSH), o aviso de versão nova oferece "Atualizar agora" com a extensão (.vsix), que é o que roda lá. Antes ele oferecia o pacote da IDE para Linux, que não atualizava nada.
-- O gasto por conversa mostra quanto foi "novo" e quanto veio do cache. O cache sai bem mais barato na cota, então o número grande nem sempre quer dizer cota gasta.
+**Contribuição:** Gabriel (@devGabrielCosta), [PR #1](https://github.com/matheusplm/apotheosys-ide/pull/1). Inclui:
+- GPT pelo Codex nativo;
+- agentes do GPT visíveis;
+- chats em paralelo, com pausa e retomada;
+- limites de modelos por provedor;
+- credenciais autorizadas no chat;
+- correções para Windows e WSL.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.14.0">Notas completas da v2.14.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+- Aba **Modelos** nas configurações do chat: permite restringir modelos e níveis de raciocínio por provedor (Claude, GPT/Codex e Gemini/outros via Antigravity) a partir do catálogo registrado, com atualização da lista, salvar em lote e descartar o rascunho. Por exemplo: Luna somente xhigh/max, Sol low/medium e Astra bloqueado. Provedores sem descoberta dinâmica usam o catálogo conhecido pela extensão, sem inventar esforços não anunciados.
+- A lista permitida vale para seleção manual, orquestrador automático, fallback, escalonamento, pontes e tarefas internas. Modelos novos ficam bloqueados quando o provedor está restrito; nenhum modelo ou esforço permitido resulta em bloqueio claro, sem usar o padrão oculto do CLI. A configuração `models.policy` é de máquina, desligada por padrão, e mudanças salvas aguardam o fim do turno ativo.
+- Com restrições em um provedor, a delegação usa as pontes validadas do Apotheosys, inclusive para a própria IA. Lançadores nativos de subagentes desse provedor são desabilitados nas execuções controladas para evitar escolhas fora da lista. Não é um bloqueio global de outros aplicativos/CLIs iniciados fora do Apotheosys.
+
+- Opção `security.allowChatCredentials`, desligada por padrão, permite usar credenciais fornecidas pelo usuário no chat para autenticação na demanda e no destino autorizados, sem exigir o cofre. Disponível em Acesso → Credenciais; propaga a permissão ao navegador e às pontes e atualiza a orientação de sessões retomadas. Desligar revoga a permissão nos pedidos seguintes. Credenciais literais em variáveis de ambiente de secure_exec são mascaradas na saída, sem cadastro persistente no cofre.
+
+- A árvore acompanha agentes nativos do Codex no chat direto e via ask_gpt: pai/filhos, nome, modelo real quando informado, andamento, conclusão, erro e interrupção. O histórico preserva a árvore ao reabrir. A telemetria usa os eventos nativos e os registros dos filhos da própria thread; não mistura outras conversas nem soma telemetria aos recibos de tokens.
+- O prompt orienta o Codex a dividir tarefas substanciais em frentes independentes com escopos e arquivos separados, aguardar os agentes e consolidar. A escolha de outro modelo usa sessão sem herdar o histórico completo quando suportado. Tarefas pequenas continuam diretas.
+- Chamadas GPT simultâneas não retomam a mesma thread em uso.
+
+- Cada chat oferece Pausar execução / Continuar execução. A pausa interrompe o turno, guarda pedido e fila local e conserva o progresso no histórico; a retomada fica disponível após reabrir/recarregar a conversa. Não congela processos no meio de um comando e não cancela outros chats.
+
+- A fila do projeto executa cada aba na sessão da própria conversa. Restauração de histórico antigo recupera pedidos e respostas pelos eventos visíveis e reconstrói um Livro separado, preservando os arquivos originais e evitando retomar threads compartilhadas. Pedidos remotos sem contexto isolado falham explicitamente em vez de usar a conversa de outra janela.
+
+_…continua nas notas completas da release._
+
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.14.1">Notas completas da v2.14.1 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
