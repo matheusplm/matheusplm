@@ -20,19 +20,17 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.14.2: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.15.2: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.14.2</b></summary>
+<summary><b>O que mudou na v2.15.2</b></summary>
 
-**Pasta fora do projeto com Acesso total**
-- Com o nível Acesso total, o Gemini, o Claude e o GPT chamados pelas pontes (`ask_gemini`, `ask_claude`, `ask_gpt`) aceitam qualquer pasta que exista, como um projeto irmão do que está aberto ("Jogo 2" com o "Jogo 1" aberto). Antes, eles recusavam com "A pasta ... está fora do projeto e das pastas liberadas pelo usuário", mesmo o orquestrador já podendo mexer nela.
-- Nos outros níveis a restrição continua. O erro agora diz onde liberar a pasta (Configurações do chat → Acesso → Onde podem mexer) e pede para a IA avisar o usuário em vez de tentar outro caminho.
+- A porta de entrada agora aparece no desenho do fluxo: o pedido passa por ela, com o modelo, o tempo e o caminho escolhido. Quando ela responde sozinha, o orquestrador fica apagado ("não foi chamado").
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.14.2">Notas completas da v2.14.2 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.15.2">Notas completas da v2.15.2 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
