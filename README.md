@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=matheusplm&color=7c3aed&style=for-the-badge&label=VISITAS+AO+PERFIL" alt="Visitas ao perfil" />
+    <img src="https://img.shields.io/github/followers/matheusplm?style=for-the-badge&color=7c3aed&label=Seguidores" alt="Seguidores" />
+      <img src="https://img.shields.io/github/stars/matheusplm?affiliations=OWNER&style=for-the-badge&color=7c3aed&label=Stars" alt="Stars" />
+</p>p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusplm&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" height="165" />
+</p>p>
+
 <div align="center">
 
 <a href="https://www.linkedin.com/in/matheus-pereira-lopes/"><img src="assets/hero.svg" width="100%" alt="Matheus Pereira Lopes de Morais — Senior AI Engineer na Versatec e Founder da ApotheoSys"></a>
@@ -8,7 +17,6 @@
 <a href="https://www.linkedin.com/in/matheus-pereira-lopes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.apotheosys.com.br/"><img src="https://img.shields.io/badge/ApotheoSys-1C1830?style=for-the-badge&logoColor=white" alt="ApotheoSys"/></a>
 <a href="https://www.potinhodigital.com.br/"><img src="https://img.shields.io/badge/Potinho_Digital-B8392C?style=for-the-badge" alt="Potinho Digital"/></a>
-<a href="https://matheusplm-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
 <a href="mailto:matheusplmorais@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
