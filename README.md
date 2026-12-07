@@ -20,18 +20,18 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.17.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.18.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.17.0</b></summary>
+<summary><b>O que mudou na v2.18.0</b></summary>
 
-- Porta de entrada: agora dá para escolher qualquer modelo permitido (Claude, Gemini ou GPT) e o esforço dele. O Haiku vem marcado como recomendado.
-- Esforço automático: na porta e no orquestrador, o esforço pode variar conforme o pedido. Quem não tinha escolhido um esforço passa a usar o automático.
+- Linux: um comando só instala e atualiza a IDE, sem sudo: `curl -fsSL https://raw.githubusercontent.com/matheusplm/apotheosys-ide/main/install.sh | bash`
+- Linux: o aviso de versão nova ganhou o botão "Atualizar agora", como no Windows.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.17.0">Notas completas da v2.17.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.18.0">Notas completas da v2.18.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
