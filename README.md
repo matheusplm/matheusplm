@@ -20,17 +20,28 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.15.2: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.16.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.15.2</b></summary>
+<summary><b>O que mudou na v2.16.0</b></summary>
 
-- A porta de entrada agora aparece no desenho do fluxo: o pedido passa por ela, com o modelo, o tempo e o caminho escolhido. Quando ela responde sozinha, o orquestrador fica apagado ("não foi chamado").
+- Ficou claro quando a IA está trabalhando: faixa colorida acima da caixa de texto (trabalhando, esperando você, pronto, parado ou erro), borda animada na caixa e texto avisando que o que for mandado entra na fila. "Pronto" fica na tela até a próxima mensagem.
+- Barra de status da IDE mostra trabalhando (com os minutos), esperando você ou pronto, em qualquer aba.
+- Com a janela sem foco, uma notificação avisa quando a IA termina ou precisa da sua permissão (apotheosys.notify.enabled).
+- Trabalhando sem nenhum sinal da IA por 5 minutos, a faixa avisa e oferece gerar o diagnóstico.
+- Fim de cada resposta: lista "Arquivos alterados" com ver o diff (antes e depois) e desfazer arquivo por arquivo, e o que entrou no pedido (regras, memórias, skills).
+- Corrigido: agente que deixava um processo em segundo plano (servidor, comando com &) prendia a chamada até o tempo limite; o orquestrador ficava consultando ask_status por muito tempo depois de o agente terminar.
+- Orquestrador mais esperto (benchmark de decisão): pergunta antes de agir em pedido vago, busca um nome direto sem criar agente, nunca coloca dois agentes editando o mesmo arquivo ao mesmo tempo. Fora do Acesso total, mostra o que será perdido e espera OK antes de apagar; no Acesso total apaga direto, avisando em uma linha. Redesenho de tela vai para a camada de construção.
+- Cada agente no desenho mostra o motivo da escolha ("por quê: log grande, Gemini leve lê barato").
+- Rodapé da resposta mostra a economia: quanto os agentes mais baratos pouparam do orquestrador, ou que a porta de entrada respondeu sem chamá-lo.
+- Configurações → Regras e Skills marcam o que merece revisão: criado pela IA, regra que cita skill inexistente ou desligada, regras e skills repetidas.
+- Erro inesperado dentro da Apotheosys vai para o log e avisa no chat, em vez de sumir em silêncio.
+- npm run bench: benchmark de decisão do orquestrador (só planeja, não executa nada).
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.15.2">Notas completas da v2.15.2 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.16.0">Notas completas da v2.16.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
