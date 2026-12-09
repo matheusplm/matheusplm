@@ -28,24 +28,41 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.19.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.20.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.19.0</b></summary>
+<summary><b>O que mudou na v2.20.0</b></summary>
 
-- Porta de entrada obrigatória: com um modelo marcado, todo pedido passa por ela (só comando e pedido interno pulam). Ela só responde sozinha pedido curto, simples e sem imagem; o resto ela encaminha, e passou de 20 s o pedido segue sem ela.
-- Modo "Apotheosys (todas as IAs)": a porta escolhe qual IA conduz o pedido, entre as conectadas e com cota. A IA da conversa só troca quando a cota acaba ou o nível do pedido muda muito.
-- Contas do Claude: o uso de cada conta é lido em paralelo, mostra o motivo quando falha e tem o botão "tentar de novo", em vez de ficar em "lendo o uso…".
-- Troca de orquestrador retoma a sessão que a IA já tinha; a troca de modelo a quente do Gemini não perde mais o chat se falhar.
-- Fim do ciclo do orquestrador: no máximo 2 chamadas de volta depois dos agentes e 3 continuações automáticas seguidas; a volta fica na IA que lançou os agentes; o prompt proíbe `schedule` e timers.
-- As CLIs (Claude Code, Codex, Gemini) ficam livres e só a barreira da IDE vale. A configuração apotheosys.cli.restrict (desligada) traz as travas de volta. Guarda de leitura e orçamentos de agente passam a vir desligados.
-- Instalar IA: o botão mostra "Instalando…", e ao terminar o cartão vira "Conectar" e o login já abre sozinho. No Gemini (sem instalador automático) a IDE abre a página e vigia o programa aparecer para fazer o mesmo.
-- Corrigido o aviso "PreToolUse:Bash hook error" que bloqueava sed, grep e cat.
+#### 2.20.0
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.19.0">Notas completas da v2.19.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+- Trocar de branch no Git Graph mantém o HEAD ligado à branch local. Ao escolher uma remota, a IDE usa a branch local que já a acompanha ou cria uma com o upstream configurado.
+- Os detalhes do commit oferecem troca de branch e criação de branch. Abrir um commit ou uma tag diretamente avisa que o HEAD ficará desanexado.
+
+#### 2.20.0-beta.3
+
+- O Git Graph destaca o commit selecionado, o HEAD e os merges e adapta as colunas a janelas estreitas.
+- Branches locais com barra no nome aparecem como locais. Os detalhes mantêm o painel aberto ao trocar de commit e mostram o erro quando a leitura falha.
+
+#### 2.20.0-beta.2
+
+- O cartão do Claude lê as janelas de 5 horas e da semana no formato atual do comando de uso, incluindo seus horários de renovação.
+- Cancelar uma busca local impede que o pedido siga para a triagem remota. Mudanças de modelo e esforço pedidas durante o trabalho aguardam o fim do turno.
+- O Git Graph procura em mais páginas por vez, cancela buscas substituídas, atualiza a seleção sem recriar as linhas e agrupa alterações detectadas enquanto a aba está oculta.
+- A verificação ignora scripts em modo de observação, encontra comandos no pacote pai quando necessário e conserva seu resultado ao reabrir o chat. O mapa detecta novos commits e mudanças de lockfile em monorepos.
+- Painéis ocultos deixam de calcular estado repetidamente. O terminal e o navegador preservam o alvo da ação e a entrada quando uma operação falha.
+
+#### 2.20.0-beta.1
+
+- Pedidos claros seguem direto para o modelo escolhido. Consultas de arquivos e símbolos aproveitam a busca local, e o encaminhamento preserva o progresso já feito.
+- A fila preserva anexos e seleções por mensagem. O chat informa quando a verificação está em andamento, quando falha e quando é cancelada.
+- As verificações usam os pacotes afetados em monorepos, reaproveitam verificações válidas e interrompem ciclos que repetem o mesmo erro. A edição inline preserva seleção, posição e finais de linha.
+- O Git Graph autoral mantém as linhas do histórico conectadas, carrega páginas além de 1.000 commits e conserva o ponto de leitura ao atualizar. Busca, detalhes e worktrees respeitam o repositório ativo.
+- A orquestração compartilha o progresso e reduz chamadas de status repetidas. O uso de cada conta é compartilhado entre painéis, os terminais mantêm a identidade das abas e o navegador recupera a entrada após falhas de navegação.
+
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.20.0">Notas completas da v2.20.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
