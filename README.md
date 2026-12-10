@@ -28,19 +28,17 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.2: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.21.2</b></summary>
+<summary><b>O que mudou na v2.21.3</b></summary>
 
-- A Apotheosys IDE e a extensão do VS Code agora compartilham a trava de modelos e esforços. As regras antigas são importadas, e a primeira ativação de uma trava exige escolher quais modelos podem rodar.
-- A Central e a paleta de comandos ganharam o atalho **Modelos permitidos**. Modelos e esforços fora da lista ficam bloqueados também para agentes e trocas automáticas.
-- A publicação confere se o VSIX e os instaladores incluem a versão e os arquivos da trava do mesmo código-fonte.
+- Os limites do Codex mostram separadamente a cota restante e o uso nas janelas de 5 horas, na semana e nos limites por modelo. O número principal e a barra indicam quanto resta, como no `/status` do Codex.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.2">Notas completas da v2.21.2 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.3">Notas completas da v2.21.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
