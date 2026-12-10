@@ -28,17 +28,18 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.4: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.21.3</b></summary>
+<summary><b>O que mudou na v2.21.4</b></summary>
 
-- Os limites do Codex mostram separadamente a cota restante e o uso nas janelas de 5 horas, na semana e nos limites por modelo. O número principal e a barra indicam quanto resta, como no `/status` do Codex.
+- O botão **Trava de IAs** fica ao lado do seletor de modelo no chat, mostra quando há restrições ativas e abre direto a configuração de modelos e esforços permitidos.
+- A delegação do Antigravity para o Claude usa a ponte correta, evitando o erro `unknown tool: "ask_claude"`. O orquestrador recebe instruções apenas para as pontes disponíveis na sessão.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.3">Notas completas da v2.21.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.4">Notas completas da v2.21.4 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
