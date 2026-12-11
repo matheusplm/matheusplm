@@ -28,20 +28,19 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.6: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.7: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.21.6</b></summary>
+<summary><b>O que mudou na v2.21.7</b></summary>
 
-- Quando um agente fica sem cota, a troca automática retoma o mesmo pedido com uma IA permitida que ainda tenha cota. A reserva recebe o contexto, os anexos e as alterações já feitas.
-- Avisos atrasados de falta de cota também encerram a espera. A IDE atualiza o estado dos agentes, inclusive os que rodam em segundo plano, e encerra o processo se ele ficar preso.
-- Uma chamada que não chegou a iniciar deixa de contar como agente em execução. Se um agente perder o sinal ou exceder o prazo, o chat informa a interrupção e libera a espera, preservando o que já foi salvo.
-- Antes de usar o terminal, o orquestrador e os agentes recebem uma sondagem das ferramentas instaladas. Ela detecta executáveis, ambientes Python do projeto e pacotes como o `pandas` dentro do `venv`, usando metadados do sistema de arquivos.
+- O chat encerra chamadas de agentes abandonadas durante a preparação. Se o orquestrador também perder o sinal, a IDE interrompe a espera e informa o que aconteceu.
+- A espera pelos agentes tem teto de 30 minutos e a síntese tem teto de 5 minutos. Se o provedor não responder a Parar, a IDE fecha a conexão após 15 segundos. Os arquivos salvos e as respostas recebidas ficam no lugar.
+- O fluxo troca o aviso de espera pelo estado final e descarta sinais atrasados dos agentes já encerrados.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.6">Notas completas da v2.21.6 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.7">Notas completas da v2.21.7 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
