@@ -28,19 +28,21 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.21.7: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.21.7</b></summary>
+<summary><b>O que mudou na v2.22.0</b></summary>
 
-- O chat encerra chamadas de agentes abandonadas durante a preparação. Se o orquestrador também perder o sinal, a IDE interrompe a espera e informa o que aconteceu.
-- A espera pelos agentes tem teto de 30 minutos e a síntese tem teto de 5 minutos. Se o provedor não responder a Parar, a IDE fecha a conexão após 15 segundos. Os arquivos salvos e as respostas recebidas ficam no lugar.
-- O fluxo troca o aviso de espera pelo estado final e descarta sinais atrasados dos agentes já encerrados.
+- A porta de entrada revisa os pedidos antes do orquestrador. Ela encaminha pedidos claros, melhora a redação quando isso ajuda e pergunta quando falta uma informação essencial. Combine com o Haiku para usar um modelo econômico.
+- Cada chat cuida só dos próprios agentes. Um agente em segundo plano de outro chat não segura mais a espera, não é encerrado por engano e não aparece no estado deste chat.
+- Se você abrir outra conversa pelo histórico durante uma resposta, o que ainda chegar dessa resposta fica na conversa original. A conversa aberta não recebe trechos de outra.
+- Com a troca automática desligada, o modo unificado respeita a escolha. Quando a IA atinge o limite, o turno para com o motivo, os arquivos alterados ficam no lugar e o pedido não passa para outra IA.
+- O relatório de gastos soma os agentes junto com o orquestrador, como o histórico da conversa, e mostra o gasto de cada IA de agentes em linha própria. Pedidos em que só os agentes gastaram também entram no relatório.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.21.7">Notas completas da v2.21.7 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.0">Notas completas da v2.22.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
