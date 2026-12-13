@@ -1,3 +1,4 @@
+<!-- Contadores ocultos por enquanto. Para reativar, remova este comentário.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=matheusplm&color=7c3aed&style=for-the-badge&label=VISITAS+AO+PERFIL" alt="Visitas ao perfil" />
     <img src="https://img.shields.io/github/followers/matheusplm?style=for-the-badge&color=7c3aed&label=Seguidores" alt="Seguidores" />
@@ -6,6 +7,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusplm&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" height="165" />
 </p>
+-->
 
 <div align="center">
 
