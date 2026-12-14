@@ -30,18 +30,17 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.1: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.2: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.22.1</b></summary>
+<summary><b>O que mudou na v2.22.2</b></summary>
 
-- A conversa aberta em outra aba recebe o estado de instalação das IAs e registra corretamente a conclusão dos subagentes Gemini. Um relatório entregue deixa de gerar aviso de falta de sinal.
-- Pedidos de log da falha recente retornam o registro da conversa sem chamar uma IA. Pedidos de explicação ou correção levam esse registro à porta de entrada e ao orquestrador.
+- Quando a porta de entrada reescreve um pedido, o botão **Ver o que mudou** abre o original e a revisão lado a lado. O texto das novas revisões fica no histórico e pode ser consultado ao reabrir o chat.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.1">Notas completas da v2.22.1 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.2">Notas completas da v2.22.2 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
