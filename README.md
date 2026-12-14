@@ -30,23 +30,20 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.4: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.22.3</b></summary>
+<summary><b>O que mudou na v2.22.4</b></summary>
 
-- Investigações amplas podem crescer em uma árvore de agentes. O chat mostra o escopo de cada frente, seus filhos e a entrega consolidada.
-- Leituras e edições delegadas a Claude, GPT ou Gemini são acompanhadas desde o início. Se uma frente falhar, os relatórios que já chegaram continuam disponíveis para a resposta final.
-- Edições com escopos de escrita sobrepostos aguardam a liberação dos arquivos. O orquestrador agrupa mudanças de assinatura com os pontos que chamam a função e orienta a conferência antes de concluir.
-- A porta de entrada usa as mensagens recentes para entender pedidos como “continua” e “pesquisa aí”. Ela consulta mais contexto quando precisa e mostra o pedido preparado no cartão da revisão.
-- O chat avisa quando a IA está sem responder e encerra turnos que perderam o sinal, mesmo sem subagentes. Os arquivos salvos ficam disponíveis para retomar o trabalho.
-- A IDE e os agentes Claude respeitam o limite de cota configurado quando recebem a leitura do provedor. O padrão é 95%. Se o Antigravity recusar o modo automático, a IDE tenta o modo padrão e informa a troca no chat.
-- Abra os arquivos de um turno em uma visão compacta por pastas. Ordene por tipo ou tamanho e veja a prévia de código, imagens e sprites em tamanho maior.
+- Quando uma frente delegada falha, o orquestrador faz uma rodada de recuperação no mesmo pedido. Ele recebe o objetivo, o worktree, os arquivos e a causa da falha para retomar apenas a parte pendente.
+- Caminhos de trabalho como `~/Documentos/...` e caminhos relativos ao projeto são resolvidos antes de iniciar o agente, respeitando as pastas permitidas.
+- O cartão da porta de entrada mostra o motivo da falha na revisão e indica quando a IDE usou o histórico local para preparar o pedido.
+- O cartão do agente mostra a causa da falha e distingue uma chamada que falhou antes de iniciar de uma execução com menos de um segundo. O diagnóstico do chat guarda essa informação.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.3">Notas completas da v2.22.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.4">Notas completas da v2.22.4 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
