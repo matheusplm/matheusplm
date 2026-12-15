@@ -30,20 +30,33 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.23.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.23.3: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.23.0</b></summary>
+<summary><b>O que mudou na v2.23.3</b></summary>
 
-- A porta de entrada responde dúvidas gerais e usa trechos recentes da conversa para preparar pedidos que dependem do projeto.
-- A IDE cria um índice local por perfil para encontrar arquivos, símbolos e trechos úteis. A busca textual funciona enquanto a semântica é preparada em segundo plano.
-- O orquestrador recebe trechos relevantes e carrega skills sob demanda. Os agentes recebem as instruções aplicáveis à tarefa delegada.
-- Os instaladores incluem o modelo local e removem o cache do índice na desinstalação.
+#### 2.23.3
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.23.0">Notas completas da v2.23.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+- Agentes delegados pelas pontes do Claude e do GPT passam a ter limites padrão de 60 chamadas de ferramenta e 120 mil tokens de contexto. A ponte do Claude aplica a proteção durante a execução, preserva os arquivos salvos e devolve o último relato disponível ao atingir o limite.
+- A síntese mantém os relatórios pendentes até receber uma resposta final. Quando outro provedor retoma o turno, o histórico conserva o gasto já registrado e detalha quanto cada provedor processou.
+- O histórico registra mudanças no tamanho do contexto ao longo do turno. O índice local deixa de agendar trabalho pendente depois de ser desligado.
+- O Git Graph reaproveita os dados do repositório ao filtrar branches e usa a referência exata no checkout. A barra do chat e os controles do grafo se ajustam a janelas estreitas.
+
+#### 2.23.2
+
+- O botão Instalar do Codex no Linux e no WSL usa o instalador nativo da OpenAI. A IDE encontra o binário Linux na pasta do usuário assim que a instalação termina.
+- No WSL, a detecção deixa de selecionar atalhos do Windows trazidos pelo PATH. A conta distingue um CLI com falha de inicialização de um CLI aguardando login.
+
+#### 2.23.1
+
+- Consultar a descrição de uma ferramenta no Antigravity aparece como leitura, sem gerar um cartão de agente concluído.
+- O fluxo mostra quando o orquestrador está procurando no projeto, preparando a resposta ou juntando resultados de agentes.
+- A porta prioriza o projeto mencionado na conversa. A resposta distingue o que foi localizado, conferido em arquivo e executado.
+
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.23.3">Notas completas da v2.23.3 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
