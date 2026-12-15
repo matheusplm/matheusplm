@@ -30,20 +30,20 @@
   <img src="assets/h-ide-light.svg" width="100%" alt="Apotheosys IDE">
 </picture>
 
-<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.22.4: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
+<a href="https://github.com/matheusplm/apotheosys-ide"><img src="assets/ide.svg" width="100%" alt="Apotheosys IDE v2.23.0: Claude, Gemini e GPT trabalhando juntos como uma IA só, dentro do seu editor. Roteador entre IAs, orquestrador que planeja e distribui para agentes, várias contas por IA com troca automática no limite, navegador controlado pela IA e desfazer turno. Windows, Linux e extensão para VS Code."></a>
 
 <p align="center"><a href="https://github.com/matheusplm/apotheosys-ide/releases/latest"><b>Baixar a última versão ↗</b></a> · <a href="https://github.com/matheusplm/apotheosys-ide">código e documentação</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">changelog</a></p>
 
 <!-- IDE-CHANGELOG:START -->
 <details>
-<summary><b>O que mudou na v2.22.4</b></summary>
+<summary><b>O que mudou na v2.23.0</b></summary>
 
-- Quando uma frente delegada falha, o orquestrador faz uma rodada de recuperação no mesmo pedido. Ele recebe o objetivo, o worktree, os arquivos e a causa da falha para retomar apenas a parte pendente.
-- Caminhos de trabalho como `~/Documentos/...` e caminhos relativos ao projeto são resolvidos antes de iniciar o agente, respeitando as pastas permitidas.
-- O cartão da porta de entrada mostra o motivo da falha na revisão e indica quando a IDE usou o histórico local para preparar o pedido.
-- O cartão do agente mostra a causa da falha e distingue uma chamada que falhou antes de iniciar de uma execução com menos de um segundo. O diagnóstico do chat guarda essa informação.
+- A porta de entrada responde dúvidas gerais e usa trechos recentes da conversa para preparar pedidos que dependem do projeto.
+- A IDE cria um índice local por perfil para encontrar arquivos, símbolos e trechos úteis. A busca textual funciona enquanto a semântica é preparada em segundo plano.
+- O orquestrador recebe trechos relevantes e carrega skills sob demanda. Os agentes recebem as instruções aplicáveis à tarefa delegada.
+- Os instaladores incluem o modelo local e removem o cache do índice na desinstalação.
 
-<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.22.4">Notas completas da v2.22.4 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
+<p><a href="https://github.com/matheusplm/apotheosys-ide/releases/tag/v2.23.0">Notas completas da v2.23.0 ↗</a> · <a href="https://github.com/matheusplm/apotheosys-ide/releases">todas as versões ↗</a></p>
 
 </details>
 <!-- IDE-CHANGELOG:END -->
